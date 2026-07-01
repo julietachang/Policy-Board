@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
+<html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Policy Board — Shining 3D Dental</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <style>
   :root{
     --brand:#0074FF;
@@ -223,13 +222,13 @@
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body>
+<body class="">
 
 <!-- GATE -->
 <div class="gate">
   <div class="gate-card">
     <div class="gate-mark">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4Z"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4Z"></path></svg>
     </div>
     <h1>Policy Board</h1>
     <div class="sub">Shining 3D Dental · internal</div>
@@ -245,7 +244,7 @@
   <aside class="rail">
     <div class="brand">
       <div class="brand-mark">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4Z"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6l-8-4Z"></path></svg>
       </div>
       <div>
         <div class="brand-name">Policy Board</div>
@@ -261,27 +260,27 @@
     <div class="top">
       <div>
         <h1>Policies</h1>
-        <p class="lede" id="lede">Find a policy, open the source in Drive.</p>
+        <p class="lede" id="lede">12 of 12 policies</p>
       </div>
       <div class="actions">
         <button class="btn btn-publish" onclick="requestPublish('Update policy board')" title="Commit the current board to GitHub (publishes live)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v8"/><path d="m8 17 4-4 4 4"/><path d="M20 16.7A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13v8"></path><path d="m8 17 4-4 4 4"></path><path d="M20 16.7A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"></path></svg>
           Publish
         </button>
         <button class="btn btn-ghost" onclick="openPwModal()" title="Change the board password (owner only)">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 2-2 2m-3.4 3.4a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78Zm0 0L19 4m-3 3 1.5 1.5"/><circle cx="7.5" cy="15.5" r="1"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 2-2 2m-3.4 3.4a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78Zm0 0L19 4m-3 3 1.5 1.5"></path><circle cx="7.5" cy="15.5" r="1"></circle></svg>
           Password
         </button>
         <button class="btn btn-ghost" onclick="exportJSON()" title="Export data as JSON backup">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
           JSON
         </button>
         <button class="btn btn-ghost" onclick="saveBoard()" title="Download this board as an HTML file with your changes baked in">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
           Save board
         </button>
         <button class="btn btn-primary" onclick="openModal()">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
           Add policy
         </button>
       </div>
@@ -289,7 +288,7 @@
 
     <div class="controls">
       <div class="search">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
         <input id="search" type="search" placeholder="Search policies, owners, keywords…" oninput="render()" aria-label="Search policies">
       </div>
     </div>
@@ -306,7 +305,7 @@
     <div class="modal-head">
       <h2 id="modalTitle">Add policy</h2>
       <button class="icon-btn" onclick="closeModal()" aria-label="Close">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
     </div>
     <div class="modal-body">
@@ -317,7 +316,7 @@
       </div>
       <div class="field">
         <label for="f-cat">Category</label>
-        <select id="f-cat"></select>
+        <select id="f-cat"><option value="RMA &amp; Repairs">RMA &amp; Repairs</option><option value="Loaners">Loaners</option><option value="PTO &amp; Leave Requests">PTO &amp; Leave Requests</option><option value="Return of Goods">Return of Goods</option><option value="Internal Operations">Internal Operations</option><option value="Warranty Terms &amp; Coverage">Warranty Terms &amp; Coverage</option></select>
       </div>
       <div class="field">
         <label for="f-desc">Policy</label>
@@ -343,7 +342,7 @@
   </div>
 </div>
 
-<div class="toast" id="toast"></div>
+<div class="toast show" id="toast">Publishing to GitHub…</div>
 
 <!-- CHANGE PASSWORD MODAL -->
 <div class="scrim" id="pwScrim" onclick="if(event.target===this)closePwModal()">
@@ -351,7 +350,7 @@
     <div class="modal-head">
       <h2 id="pwModalTitle">Change password</h2>
       <button class="icon-btn" onclick="closePwModal()" aria-label="Close">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
     </div>
     <div class="modal-body">
@@ -389,12 +388,12 @@
 </div>
 
 <!-- GITHUB TOKEN MODAL -->
-<div class="scrim" id="tokenScrim" onclick="if(event.target===this)closeTokenModal()">
+<div class="scrim show" id="tokenScrim" onclick="if(event.target===this)closeTokenModal()">
   <div class="modal" style="max-width:460px" role="dialog" aria-modal="true" aria-labelledby="tokenTitle">
     <div class="modal-head">
       <h2 id="tokenTitle">Publish to GitHub</h2>
       <button class="icon-btn" onclick="closeTokenModal()" aria-label="Close">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
     </div>
     <div class="modal-body">
@@ -416,18 +415,114 @@
 <!-- ===== DATA (edited in place when you Save board) ===== -->
 <script id="policy-data" type="application/json">
 [
-  {"id":"p1","title":"RMA Process — Master Workflow","cat":"RMA & Repairs","desc":"How to log an RMA, route it under-warranty vs out-of-warranty, and trigger loaner logistics. Use for every hardware return or repair request.","owner":"Julieta","modified":"Jun 24, 2026","link":""},
-  {"id":"p2","title":"Out-of-Warranty Repair Approval","cat":"RMA & Repairs","desc":"Quote and approval chain for repairs outside the warranty window, including the customer sign-off required before work begins.","owner":"Daniel","modified":"Jun 18, 2026","link":""},
-  {"id":"p3","title":"Loaner Device Agreement","cat":"Loaners","desc":"Signed agreement required before a loaner ships, plus the tracking ID and serial-number logging owned by Daniel and Qisen.","owner":"Qisen","modified":"Jun 20, 2026","link":""},
-  {"id":"p4","title":"Loaner Return & Reconciliation","cat":"Loaners","desc":"Steps to recover a loaner once the customer's unit is repaired: return label, condition check, and closing the loaner record.","owner":"Daniel","modified":"Jun 12, 2026","link":""},
-  {"id":"p5","title":"PTO Request & Approval","cat":"PTO & Leave Requests","desc":"How to request paid time off, required notice periods, and approval routing for the support team.","owner":"HR","modified":"May 30, 2026","link":""},
-  {"id":"p6","title":"Leave of Absence","cat":"PTO & Leave Requests","desc":"Extended and medical leave: eligibility, documentation, and how coverage is arranged while someone is out.","owner":"HR","modified":"Apr 15, 2026","link":""},
-  {"id":"p7","title":"Return of Goods — Authorization","cat":"Return of Goods","desc":"When and how goods may be returned for credit or exchange, the authorization required, and restocking conditions.","owner":"Operations","modified":"Jun 10, 2026","link":""},
-  {"id":"p8","title":"Inbound Shipping & Labels","cat":"Return of Goods","desc":"Generating inbound labels, packaging standards for returned hardware, and customs notes for international units.","owner":"Daniel","modified":"May 28, 2026","link":""},
-  {"id":"p9","title":"Product Launch SOP","cat":"Internal Operations","desc":"Standard steps to take a product from internal readiness to market launch across EU, US, APAC, MEA, LATAM, and Japan.","owner":"Julieta","modified":"Jun 22, 2026","link":""},
-  {"id":"p10","title":"AE Onboarding & Ramp-Up","cat":"Internal Operations","desc":"First-90-days plan for new Applications Engineers: shadowing, mock trainings, and the evaluation rubric.","owner":"Julieta","modified":"Jun 26, 2026","link":""},
-  {"id":"p11","title":"Warranty Terms & Coverage","cat":"Warranty Terms & Coverage","desc":"What scanners, printers, resins, and accessories are covered, for how long, and the standard coverage window per product line.","owner":"Support","modified":"Apr 30, 2026","link":""},
-  {"id":"p12","title":"Warranty Exclusions & Claims","cat":"Warranty Terms & Coverage","desc":"What voids coverage, how to file a warranty claim, and the evidence required to process one.","owner":"Support","modified":"Jun 05, 2026","link":""}
+  {
+    "id": "p1",
+    "title": "RMA Process — Master Workflow",
+    "cat": "RMA & Repairs",
+    "desc": "How to log an RMA, route it under-warranty vs out-of-warranty, and trigger loaner logistics. Use for every hardware return or repair request.",
+    "owner": "Julieta",
+    "modified": "Jun 24, 2026",
+    "link": ""
+  },
+  {
+    "id": "p2",
+    "title": "Out-of-Warranty Repair Approval",
+    "cat": "RMA & Repairs",
+    "desc": "Quote and approval chain for repairs outside the warranty window, including the customer sign-off required before work begins.",
+    "owner": "Daniel",
+    "modified": "Jun 18, 2026",
+    "link": ""
+  },
+  {
+    "id": "p3",
+    "title": "Loaner Device Agreement",
+    "cat": "Loaners",
+    "desc": "Signed agreement required before a loaner ships, plus the tracking ID and serial-number logging owned by Daniel and Qisen.",
+    "owner": "Qisen",
+    "modified": "Jun 20, 2026",
+    "link": ""
+  },
+  {
+    "id": "p4",
+    "title": "Loaner Return & Reconciliation",
+    "cat": "Loaners",
+    "desc": "Steps to recover a loaner once the customer's unit is repaired: return label, condition check, and closing the loaner record.",
+    "owner": "Daniel",
+    "modified": "Jun 12, 2026",
+    "link": ""
+  },
+  {
+    "id": "p5",
+    "title": "PTO Request & Approval",
+    "cat": "PTO & Leave Requests",
+    "desc": "How to request paid time off, required notice periods, and approval routing for the support team.",
+    "owner": "HR",
+    "modified": "May 30, 2026",
+    "link": ""
+  },
+  {
+    "id": "p6",
+    "title": "Leave of Absence",
+    "cat": "PTO & Leave Requests",
+    "desc": "Extended and medical leave: eligibility, documentation, and how coverage is arranged while someone is out.",
+    "owner": "HR",
+    "modified": "Apr 15, 2026",
+    "link": ""
+  },
+  {
+    "id": "p7",
+    "title": "Return of Goods — Authorization",
+    "cat": "Return of Goods",
+    "desc": "When and how goods may be returned for credit or exchange, the authorization required, and restocking conditions.",
+    "owner": "Operations",
+    "modified": "Jun 10, 2026",
+    "link": ""
+  },
+  {
+    "id": "p8",
+    "title": "Inbound Shipping & Labels",
+    "cat": "Return of Goods",
+    "desc": "Generating inbound labels, packaging standards for returned hardware, and customs notes for international units.",
+    "owner": "Daniel",
+    "modified": "May 28, 2026",
+    "link": ""
+  },
+  {
+    "id": "p9",
+    "title": "Product Launch SOP",
+    "cat": "Internal Operations",
+    "desc": "Standard steps to take a product from internal readiness to market launch across EU, US, APAC, MEA, LATAM, and Japan.",
+    "owner": "Julieta",
+    "modified": "Jun 22, 2026",
+    "link": ""
+  },
+  {
+    "id": "p10",
+    "title": "AE Onboarding & Ramp-Up",
+    "cat": "Internal Operations",
+    "desc": "First-90-days plan for new Applications Engineers: shadowing, mock trainings, and the evaluation rubric.",
+    "owner": "Julieta",
+    "modified": "Jun 26, 2026",
+    "link": ""
+  },
+  {
+    "id": "p11",
+    "title": "Warranty Terms & Coverage",
+    "cat": "Warranty Terms & Coverage",
+    "desc": "What scanners, printers, resins, and accessories are covered, for how long, and the standard coverage window per product line.",
+    "owner": "Support",
+    "modified": "Apr 30, 2026",
+    "link": ""
+  },
+  {
+    "id": "p12",
+    "title": "Warranty Exclusions & Claims",
+    "cat": "Warranty Terms & Coverage",
+    "desc": "What voids coverage, how to file a warranty claim, and the evidence required to process one.",
+    "owner": "Support",
+    "modified": "Jun 05, 2026",
+    "link": ""
+  }
 ]
 </script>
 
@@ -770,5 +865,6 @@ function toast(msg){
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){closeModal();closePwModal();closeTokenModal();} });
 window.addEventListener('DOMContentLoaded',()=>{ const p=$('#pw'); if(p) p.focus(); });
 </script>
-</body>
-</html>
+
+
+</body></html>
