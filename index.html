@@ -260,7 +260,7 @@
     <div class="top">
       <div>
         <h1>Policies</h1>
-        <p class="lede" id="lede">12 of 12 policies</p>
+        <p class="lede" id="lede">2 of 12 policies · Loaners</p>
       </div>
       <div class="actions">
         <button class="btn btn-publish" onclick="requestPublish('Update policy board')" title="Commit the current board to GitHub (publishes live)">
@@ -303,13 +303,13 @@
 <div class="scrim" id="scrim" onclick="if(event.target===this)closeModal()">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-head">
-      <h2 id="modalTitle">Add policy</h2>
+      <h2 id="modalTitle">Edit policy</h2>
       <button class="icon-btn" onclick="closeModal()" aria-label="Close">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
       </button>
     </div>
     <div class="modal-body">
-      <input type="hidden" id="f-id">
+      <input type="hidden" id="f-id" value="p3">
       <div class="field">
         <label for="f-title">Policy name</label>
         <input id="f-title" type="text" placeholder="e.g. Out-of-Warranty Repair Approval">
@@ -334,7 +334,7 @@
       </div>
     </div>
     <div class="modal-foot">
-      <button class="del-link" id="delBtn" onclick="deletePolicy()" style="display:none">Delete policy</button>
+      <button class="del-link" id="delBtn" onclick="deletePolicy()" style="display: inline;">Delete policy</button>
       <span style="flex:1"></span>
       <button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
       <button class="btn btn-primary" onclick="savePolicy()">Save</button>
@@ -437,9 +437,9 @@
     "id": "p3",
     "title": "Loaner Device Agreement",
     "cat": "Loaners",
-    "desc": "Signed agreement required before a loaner ships, plus the tracking ID and serial-number logging owned by Daniel and Qisen.",
+    "desc": "Signed agreement required before a loaner ships, plus the tracking ID and serial-number logging owned by Daniel and Qisen.\n\nIf customer does not return the loaner device after 30 days of the repaired device being returned, you may:\n\n- Warn user that personal and loaner scanners will be locked in 2-3 days if loaner is not shipped back \n\n- Proceed to lock both scanners.",
     "owner": "Qisen",
-    "modified": "Jun 20, 2026",
+    "modified": "Jul 02, 2026",
     "link": ""
   },
   {
